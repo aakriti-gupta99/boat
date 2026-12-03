@@ -7,10 +7,11 @@
 body {
   background-image: url("https://static.vecteezy.com/system/resources/previews/000/686/284/non_2x/golden-mandala-with-bokeh-vector.jpg");
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: 100% auto;
   background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
   width: 100%;
-  height: 130vh;
 }
 
 header {
@@ -42,27 +43,7 @@ nav a {
 nav a:hover {
   color: #f3d38a;
 }
-@media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    gap: 1.5rem;
-    padding: 1.5rem;
-  }
 
-  .logo {
-    font-size: 1.8rem;
-  }
-
-  nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-  }
-
-  nav a {
-    font-size: 1rem;
-  }
-}
 .hero-text {
   font-family: "Cormorant Garamond", serif;
   font-style: normal;
@@ -184,88 +165,6 @@ hr {
   margin-top: 1rem;
 }
 
-@media (max-width: 768px) {
-  .hero-text {
-    font-size: 2rem;
-    padding: 2rem 1rem 0;
-  }
-
-  .hero-subtext {
-    font-size: 1rem;
-    padding: 1rem;
-  }
-
-  .hero-button {
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    padding: 1rem;
-  }
-
-  .hero-image {
-    margin-top: 1rem;
-  }
-
-  .footer-text {
-    flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
-    gap: 1.5rem;
-    font-size: 2rem;
-  }
-
-  .btn {
-    font-size: 1rem;
-    padding: 0.8rem 1rem;
-  }
-
-  footer {
-    height: auto;
-    min-height: 100vh;
-  }
-
-  footer .container {
-    flex-wrap: wrap;
-  }
-
-  footer .box {
-    width: 50%;
-    margin-top: 1rem;
-    padding: 1.5rem 1rem;
-  }
-
-  footer .box img {
-    max-width: 100%;
-    object-fit: cover;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-text {
-    font-size: 1.6rem;
-  }
-
-  .hero-button {
-    flex-direction: column;
-  }
-
-  .footer-text {
-    font-size: 1.4rem;
-  }
-
-  footer .container {
-    flex-direction: column;
-  }
-
-  footer .box {
-    width: 100%;
-    text-align: center;
-  }
-
-  .culture-boat {
-    font-size: 0.9rem;
-  }
-}
-
 .service-heading {
   text-align: center;
   padding: 4rem 1rem 3rem;
@@ -343,18 +242,75 @@ hr {
   color: #9e4650;
 }
 
-@media (max-width: 768px) {
-  .service-container {
-    grid-template-columns: 1fr;
-    padding: 2rem;
+/* TABLET AND MOBILE RESPONSIVE */
+@media screen and (max-width: 768px) {
+  /* Header */
+  header {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  nav a {
+    font-size: 1rem;
+  }
+
+  /* Home Page */
+  .hero-text {
+    font-size: 2rem;
+    padding: 2rem 1rem 0;
+  }
+
+  .hero-subtext {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .hero-button {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .hero-image {
+    margin-top: 1rem;
+  }
+
+  .hero-image p {
+    font-size: 1rem;
+    padding-top: 1rem;
+  }
+
+  /* Services Page */
+  .service-heading {
+    padding: 2rem 1rem;
   }
 
   .service-heading h1 {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
-}
 
-@media (max-width: 480px) {
+  .service-heading p {
+    font-size: 1rem;
+  }
+
+  .service-container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 30px;
+  }
+
   .service-item {
     flex-direction: column;
     align-items: flex-start;
@@ -365,14 +321,57 @@ hr {
   }
 
   .service-img img {
-    height: 200px;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
   }
 
   .service-info h2 {
     font-size: 1.3rem;
   }
 
-  .service-heading h1 {
-    font-size: 2rem;
+  .service-info p {
+    font-size: 14px;
+  }
+
+  /* Footer */
+  footer {
+    min-height: auto;
+  }
+
+  .footer-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  footer .container {
+    flex-wrap: wrap;
+  }
+
+  footer .box {
+    width: 50%;
+    margin-top: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  footer .box img {
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  hr {
+    margin-top: 2rem;
+  }
+
+  .culture-boat {
+    font-size: 0.9rem;
   }
 }
