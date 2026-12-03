@@ -1,0 +1,378 @@
+@import url("https://fonts.googleapis.com/css2?family=Calistoga&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fredoka:wght@300..700&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/000/686/284/non_2x/golden-mandala-with-bokeh-vector.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 130vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem;
+  border: 2px solid #e5b85c;
+}
+
+.logo {
+  font-size: 2rem;
+  color: #e5b85c;
+}
+nav ul {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #d6b66a;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #f3d38a;
+}
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  nav a {
+    font-size: 1rem;
+  }
+}
+.hero-text {
+  font-family: "Cormorant Garamond", serif;
+  font-style: normal;
+  font-size: 4rem;
+  text-align: center;
+  padding-top: 3rem;
+  color: #e5b85c;
+}
+.hero-subtext {
+  color: rgb(240, 118, 118);
+  font-family: "Cormorant Garamond", serif;
+  font-style: normal;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.hero-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8rem;
+  padding: 2rem 0;
+}
+.hero-image {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #e5b85c;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.8);
+  margin-top: 8rem;
+}
+
+.hero-image img {
+  padding-left: 5px;
+  width: 98%;
+  height: 60%;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: #e5b85c 0px 0px 8px 1px;
+}
+
+.hero-image p {
+  color: #e5b85c;
+  text-align: center;
+  padding-top: 2rem;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+footer {
+  background-color: black;
+  width: 100%;
+  min-height: 100vh;
+  margin-top: 100px;
+}
+.footer-text {
+  color: #f1dcb0;
+  font-size: 3rem;
+  border: 5px solid #e5b85c;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+.btn {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  border: 1.5px solid #e5b85c;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  background-color: rgb(110, 10, 10);
+  box-shadow: 0px 0px 8px 1px #e5b85c;
+  text-decoration: none;
+  color: #e5b85c;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.footer-text p {
+  margin: 0;
+}
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+footer .box {
+  margin-top: 5rem;
+  color: #bebcb7;
+  padding: 3rem 2rem;
+  width: 25%;
+  border-right: 1px solid #333;
+  text-align: center;
+}
+footer .box ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer .box li {
+  padding: 0.5rem 0;
+}
+
+footer .box img {
+  border-radius: 50%;
+  width: 150px;
+  height: 120px;
+  margin-right: 0.5rem;
+}
+hr {
+  margin-top: 5rem;
+}
+.culture-boat {
+  text-align: center;
+  color: #bebcb7;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 2rem;
+    padding: 2rem 1rem 0;
+  }
+
+  .hero-subtext {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .hero-button {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .hero-image {
+    margin-top: 1rem;
+  }
+
+  .footer-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+    font-size: 2rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  footer {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  footer .container {
+    flex-wrap: wrap;
+  }
+
+  footer .box {
+    width: 50%;
+    margin-top: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  footer .box img {
+    max-width: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text {
+    font-size: 1.6rem;
+  }
+
+  .hero-button {
+    flex-direction: column;
+  }
+
+  .footer-text {
+    font-size: 1.4rem;
+  }
+
+  footer .container {
+    flex-direction: column;
+  }
+
+  footer .box {
+    width: 100%;
+    text-align: center;
+  }
+
+  .culture-boat {
+    font-size: 0.9rem;
+  }
+}
+
+.service-heading {
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+}
+
+.service-heading h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3.5rem;
+  color: #e5b85c;
+}
+
+.service-heading h1 span {
+  color: #9e4650;
+}
+
+.service-heading p {
+  color: #f1dcb0;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.service-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 2rem 5%;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.service-img {
+  width: 45%;
+  flex-shrink: 0;
+}
+
+.service-img img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border: 2px solid #e5b85c;
+  border-radius: 15px;
+}
+
+.service-info {
+  color: #f1dcb0;
+}
+
+.service-info h2 {
+  color: #e5b85c;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.service-info p {
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.service-info a {
+  padding: 0.8rem 1rem;
+  background-color: #9e4650;
+  color: #e0cca4;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  border-radius: 5px;
+}
+
+.service-info a:hover {
+  color: #9e4650;
+}
+
+@media (max-width: 768px) {
+  .service-container {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+  }
+
+  .service-heading h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .service-img {
+    width: 100%;
+  }
+
+  .service-img img {
+    height: 200px;
+  }
+
+  .service-info h2 {
+    font-size: 1.3rem;
+  }
+
+  .service-heading h1 {
+    font-size: 2rem;
+  }
+}
