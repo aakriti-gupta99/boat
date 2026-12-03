@@ -6,11 +6,10 @@
 }
 body {
   background-image: url("https://static.vecteezy.com/system/resources/previews/000/686/284/non_2x/golden-mandala-with-bokeh-vector.jpg");
-  background-repeat: no-repeat;
+  background-repeat: repeat-y;
   background-size: 100% auto;
   background-position: center;
-  background-attachment: fixed;
-  min-height: 100vh;
+  min-height: 150vh;
   width: 100%;
 }
 
